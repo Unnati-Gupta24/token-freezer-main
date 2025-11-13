@@ -6,7 +6,7 @@ Simple overview of user/purpose.
 
 This project tracks all the wallet that buys the token from Raydium AMM V4 Pools and send freeze transaction, 
 enabling users not to be able to sell the token they bought
-
+ 
 ### This can be used for various strategies, to control the funds in the pool.
 
 ## Getting Started
